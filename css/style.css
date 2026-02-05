@@ -1,0 +1,24 @@
+.mudar-cor {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.bg-green {
+  background-color: green;
+}
+
+.bg-yellow {
+  background-color: yellow;
+}
+
+.bg-white {
+  background-color: white;
+}
+
+.bg-blue {
+  background-color: blue;
+}
+
+body {
+  transition: background-color 0.8s ease-in-out;
+}
